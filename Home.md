@@ -1,1 +1,16 @@
-Welcome to the K2UI wiki!
+This set of controls is used by the K2D2 Kerbal Space Program 2 mod
+
+You can use this repo as an example of use of the controls.
+https://github.com/cfloutier/test_k2ui 
+
+----------
+## UI Builder
+
+Creates a new `Visual Tree Asset` 
+
+all controls are available in the UI Builder :
+
+![image](https://github.com/cfloutier/K2UI/assets/11272483/fe3969e5-a7e7-49f6-be18-3b60e73935a2)
+
+
+
