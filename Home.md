@@ -21,7 +21,7 @@ use The main K2UI.uss as it includes all others uss files
 
 * [Labels](Labels.md)
 * [Groups](Groups.md)
-
+* [Enumerates](Enum.md)
 
 
 
