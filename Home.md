@@ -17,6 +17,10 @@ all controls are available in the UI Builder :
 all uss files are located in the `K2UI/Runtime/Controls/USS` folder
 use The main K2UI.uss as it includes all others uss files
 
+## Controls
+
+* [Labels](Labels.md)
+
 ## Labels (Labels.cs)
 
 ### `Console`  : a Label used as a console. 
