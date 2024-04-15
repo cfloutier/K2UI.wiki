@@ -30,13 +30,13 @@ The control adds a simples `Set` and `Add` functions that clear the content and 
 
 * `StatusLine` : another label that can change
 
-
 **class** : `.k2-status-line` and `.k2-status-line--normal` / `.k2-status-line--warning` / `.k2-status-line--error`
 
 a simple label with a variable used to setup a status color
 
 ![image](https://github.com/cfloutier/K2UI/assets/11272483/eaa4787a-0339-40cf-a7e6-5fe5bbe574b4)
 
+![image](https://github.com/cfloutier/K2UI/assets/11272483/6f1e5c69-34d9-4cb5-9d23-b4455b7176c7)
 
 
 
