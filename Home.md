@@ -12,15 +12,14 @@ all controls are available in the UI Builder :
 
 ![image](https://github.com/cfloutier/K2UI/assets/11272483/fe3969e5-a7e7-49f6-be18-3b60e73935a2)
 
-## uss
+## .uss
 
 all uss files are located in the `K2UI/Runtime/Controls/USS` folder
+use The main K2UI.uss as it includes all others uss files
 
-## Controls
+## Labels (Labels.cs)
 
-### Labels (Labels.cs and )
-
-* `Console : a simple Label used as a console. 
+### `Console`  : a simple Label used as a console. 
 
 **class** : `.console`
 
@@ -28,7 +27,7 @@ The control adds a simples `Set` and `Add` functions that clear the content and 
 
 ![image](https://github.com/cfloutier/K2UI/assets/11272483/bcb6fd03-1edf-4626-aa99-f3f7b9ca3b38)
 
-* `StatusLine` : another label that can change
+### `StatusLine` : another label that can change
 
 **class** : `.k2-status-line` and `.k2-status-line--normal` / `.k2-status-line--warning` / `.k2-status-line--error`
 
