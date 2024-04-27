@@ -63,8 +63,11 @@ It is a behavior that I needed for K2D2 mod but it is fully optional. the Tabs S
     }
 ```
 
+You can see more example in the test_k2ui repo : https://github.com/cfloutier/test_k2ui
+
 -------------------
-After 4 attemps I finally found a quite solid logic. 
+
+
 
  
 
