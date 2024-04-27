@@ -17,7 +17,9 @@ The control can be bound with a `KTools.EnumSetting<TEnum>`. see [Binding](Bindi
 ### uss classes 
 
 * the buttons uses the `.toggle_button` class
-* the InlineEnum used the '.inline_enum' class
+* the InlineEnum used the `.inline_enum` class
 
+### Binding
 
+You can bind with a `EnumSetting` see [Settings](Settings.md)
 
