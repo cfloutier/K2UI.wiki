@@ -40,8 +40,6 @@ There are 3 levels of lines : 1°, 5°, 10° and 45°. The y value is compued fr
 
 others uss classes are used for inner labels and main control frame
 
-## Binding
-
 ## Binding 
 
 It can be bound with a `Setting<float>` or `ClampSetting<float>` 
