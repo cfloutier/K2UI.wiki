@@ -14,12 +14,13 @@
 
 ## uss
 
-
 `.k2-progress-bar` is the main class. 
 
 divided with the `#frame`, `#progress` and `#label` named elements
 
 the 4 classes are located in the [K2UI.uss](../blob/master/Runtime/USS/K2UI.uss#L221)
+
+The width is adapted to parent Element and the Height can be set up freely. The text will remain centered and the height of the inner bar is adapted.
 
 ## What is inside the K2ProgressBar..
 
