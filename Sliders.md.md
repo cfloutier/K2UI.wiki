@@ -56,6 +56,29 @@ ex :
 ```
 
 
+### uss classes 
+
+* the buttons uses the `.k2-slider` class. 
+The whole list of subclasses are located into [K2Slider.uss](../blob/main/Runtime/USS/K2Slider.uss)
+
+Thoses classes mainly overload defaults uss values from the standard Slider. 
+
+## What is inside the K2Compass..
+
+This control is deeply inspired from the tutorial [Nj Tutorial](https://www.youtube.com/watch?v=pUFG1u6dNQ4&ab_channel=Hj)
+
+thanks for this excellent tutorial. I've learn much there.
+
+The controler is mainly a modified version of the Standard Unity Slider. The Label is moved depending on the `label_on_top` value. It has been tricky to make without anoying the rest of default Slider Behavior. There were many case of flickering from left to top. so take care if you want to do modifications of the codes.
+
+The green line is added using a Visualelement that is aligned with the Dragger Element. It is located inside the round center line to avoid flickering. 
+
+The Min - Max Is a new labels added on bottom.
+
+
+
+ 
+
 
 
 
