@@ -14,7 +14,7 @@ The Compass is used to gives and set the heading direction
 ex : with 200° : ![image](https://github.com/cfloutier/K2UI/assets/11272483/5fe9fd4d-9528-485f-babf-ec8765a31acd)
 it could be useful for larger windows
 
-* **interactive** : boolean. if true the user can drag the compass to choose the direction. 
+* **interactive** : boolean. if true the user can drag the compass to choose the direction. The compas can be used as infortive or interactive.
 
 ### uss classes 
 
@@ -42,7 +42,6 @@ others uss classes are used for inner labels and main control frame
 
 ## Binding
 
-
 ## Binding 
 
 It can be bound with a `Setting<float>` or `ClampSetting<float>` 
@@ -54,9 +53,32 @@ ex :
 
    public void init(VisualElement panel)
    {
-        panel.Q<K2Compas>("compas").Bind(heading );
+        panel.Q<K2Compas>("heading_compas").Bind(heading);
    }
 ```
+
+## What is inside the K2Compass..
+
+This control is my favorite. It's the final and more difficult I wanted to code. I've learned much from the main K2Slider and I could write something more complex. 
+
+The Control is divided into 3 layers 
+* The lines : Where Lines are rendered using the Unity Toolkit VectorApi
+* the texts : Where label are dynamically added using a factory of buttons and labels
+* the shadow : a simple bitmap used to darken the border. (just because it's nicer)
+
+The Lines are dynamically positioned in the function `void Draw(MeshGenerationContext ctx)`
+
+On the whole with of the control is positionned each line at each value change. The performance is quite good, I've not met any lag using it. Vector Api is quite excellent. 
+
+The texts are buttons (For cardinals points N NE S etc...) and simple Labels. They are position using the same logic as lines in `void setUpLabels()`. I've add to write a little factory to avoid creating new VisualElements. It keeps used Elements in simple cache memory. Without taht there were severe performance issues.
+
+
+
+
+
+ 
+
+
 
 
 
