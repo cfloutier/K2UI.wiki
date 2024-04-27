@@ -39,7 +39,17 @@ It can be bound with a `Setting<float>` or `ClampSetting<float>` for `K2Slider`
 
 and with Setting<float> and `ClampSettingInt` for the `K2SliderInt`.
 
+If you bind a **ClampSetting**,  min and max properties are copied from the settings to the UI.
 
+ex : 
+```
+   public ClampSetting<int> int_item = new ClampSetting<int>("my_settings.int_item", -5, -10, 10);
+
+   public void init(VisualElement panel)
+   {
+        panel.Q<K2SliderInt>("int_settings").Bind(int_item);
+   }
+```   
 
 
 
