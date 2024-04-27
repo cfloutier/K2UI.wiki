@@ -16,17 +16,17 @@ use the `K2Slider` or `K2SliderInt`, they share the same style and attributes. b
 
 ![image](https://github.com/cfloutier/K2UI/assets/11272483/e1b96576-7e91-43ba-be9f-9fed5e781f62)
 
-* Label : if none the Label is hidden
-* Label On Top : if true label is located on top of slider, if false on the left
-* Print Value : print values in the label ![image](https://github.com/cfloutier/K2UI/assets/11272483/89e951a1-2543-4e2d-a97f-ad4f83fe04d4)
-* Min Max Label : adds a line on the bottom to show min and max values. 
+* **Label** : if none the Label is hidden
+* **Label On Top** : if true label is located on top of slider, if false on the left
+* **Print Value** : print values in the label ![image](https://github.com/cfloutier/K2UI/assets/11272483/89e951a1-2543-4e2d-a97f-ad4f83fe04d4)
+* **Min Max Label** : adds a line on the bottom to show min and max values. 
   * use the `x` value, the real Min Max value will be printed there  : 
 ![image](https://github.com/cfloutier/K2UI/assets/11272483/f68e178d-3fbf-4801-bfd0-ebdf0aa14f0e)
   * use a formated string like `cold-hot` (separated with a -)
 ![image](https://github.com/cfloutier/K2UI/assets/11272483/bd8451fb-cbab-4e1b-bbc2-e0c5df6176c4)
-* Value : the startvalue
-* Min : The minimum value
-* Max : the maximum value
+* **Value** : the startvalue
+* **Min** : The minimum value
+* **Max** : the maximum value
 
 ## precise correction 
 
@@ -35,8 +35,9 @@ like standard Unity Editor fields it can be finely adjusted by draging the label
 
 ## Binding 
 
-like other controls it can be bound with a `Setting<float>` or `ClampSetting<float>` for `K2Slider`
-Setting<float> and `ClampSettingInt` for the `K2SliderInt`
+It can be bound with a `Setting<float>` or `ClampSetting<float>` for `K2Slider`
+
+and with Setting<float> and `ClampSettingInt` for the `K2SliderInt`.
 
 
 
