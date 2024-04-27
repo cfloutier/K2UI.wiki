@@ -108,7 +108,12 @@ you can acces the value with
 * the property `V` like other settings
 * but also with the `int_value` property
 
+# Load and Save to disk
 
+Use the `Load` and `Save` function.
 
+When loaded the event `onloaded_event` is invoked
 
- 
+Use the `Init` function to load and add an autosave behavior.
+The full settings will be saved to disc on each second (only if any value have changed)
+
