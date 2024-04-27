@@ -1,7 +1,6 @@
 Tabs 
 
 
-
 ## What is inside the K2Tabs
 
 Tabs has been rewritten 4 times ! it was the first element I worked on and I was struggling with UI Toolkit logic and behavior. The solutions thats were mainly used didn't satisfied what I wanted to have to be easy to configure and maintains. 
@@ -19,6 +18,7 @@ I finally had to separate the work into many differents classes :
 ## K2Page
 And finally the Mod pages could overload the `K2Page` base class. This is not a visual element as it should be linked more with the plugin logic. 
 
+This is not mandatory, the Tabs logic can work on itself without this class but is can simplify the work and I advise to use it.
 
 This class can be used to have a different behavior it the page is shown or not to avoid computing things that is not shown to the user.
 
