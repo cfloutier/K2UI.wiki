@@ -50,7 +50,20 @@ ex:
 
 the default value can be recovered using the `Reset` function
 
-## Reset
+## Binding 
+
+use the Bind function that can be found on all K2UI controls to bind values with the UI
+
+ex : 
+```
+  // in your Window's constructor
+  // panel is the root VisualElement
+  // the K2Toggle is defined with the name `bool_settings` 
+  panel.Q<K2Toggle>("bool_settings").Bind(bool_item);
+```
+
+
+
 
 
  
