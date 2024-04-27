@@ -19,9 +19,9 @@ it could be useful for larger windows
 ### uss classes 
 
 * the buttons uses the `..k2compas` class. 
-The whole list of subclasses are located into [K2Compas.uss](Runtime/USS/K2Compas.uss)
+The whole list of subclasses are located into [K2Compas.uss](../blob/main/Runtime/USS/K2Compas.uss)
 
-[I'm a relative reference to a repository file](../blob/master/LICENSE)
+
 
 * the InlineEnum used the `.inline_enum` class
 
