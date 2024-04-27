@@ -30,6 +30,18 @@ use The main K2UI.uss as it includes all others uss files
 * [ProgressBar](ProgressBar.md)
 * [Tabs](Tabs.md)
 
+## KTools
+
+Ktool are a set of classes used by the Controls
+
+* [Settings](Settings.md) : a set of class used to bind values with controls and save it to local disc as player preferences.
+* **ColorTools** : A set of tools for colors
+  * Convert colors from and to htlml codes. with `parseColor` and `formatColorHtml`
+  * Create gradients and color colections with `getRandomColorArray` and `getRainbowColorArray`
+  * use Hue Saturation Value space to and adjust colors with `FromHSV`, `ToHSV` and `changeColorHSV`
+* **Extensions** : A set of Function that extends standard cs primitives
+* **ReflexionTool** : tools to call reflexion. It is used to call private and protected functions and to access properties. Useful to call 'forbidden' interanl fucntion from the main game (Ksp2 main engine)
+* **StrTools** a set of tools used to convert to string different kind to values : like Duration, Distances and Vectors
 
 
 
