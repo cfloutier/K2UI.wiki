@@ -68,7 +68,7 @@ The Lines are dynamically positioned in the function `void Draw(MeshGenerationCo
 
 On the whole with of the control is positionned each line at each value change. The performance is quite good, I've not met any lag using it. Vector Api is quite excellent. 
 
-The texts are buttons (For cardinals points N NE S etc...) and simple Labels. They are position using the same logic as lines in `void setUpLabels()`. I've add to write a little factory to avoid creating new VisualElements. It keeps used Elements in simple cache memory. Without taht there were severe performance issues.
+The texts are buttons (For cardinals points N NE S etc...) and simple Labels. They are position using the same logic as lines in `void setUpLabels()`. I've add to write a little factory to avoid creating new VisualElements. It keeps used Elements in simple cache memory. Without that there were severe performance issues.
 
 
 
