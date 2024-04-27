@@ -35,7 +35,29 @@ you can change the lines rendering using this set of privates options :
     --line-y45: 25;
 ```
 
-* the InlineEnum used the `.inline_enum` class
+The "center line" is the control center
+There are 3 levels of lines : 1°, 5°, 10° and 45°. The y value is compued from the bottom of the control. 
+
+others uss classes are used for inner labels and main control frame
+
+## Binding
+
+
+## Binding 
+
+It can be bound with a `Setting<float>` or `ClampSetting<float>` 
+
+ex : 
+```cs
+
+   public ClampSetting<float> heading = new ClampSetting<float>("my_settings.heading ", 90, 0, 360);
+
+   public void init(VisualElement panel)
+   {
+        panel.Q<K2Compas>("compas").Bind(heading );
+   }
+```
+
 
 
 
