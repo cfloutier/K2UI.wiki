@@ -18,7 +18,10 @@ it could be useful for larger windows
 
 ### uss classes 
 
-* the buttons uses the `.toggle_button` class
+* the buttons uses the `..k2compas` class. 
+The whole list of subclasses are located into Runtime/USS/K2Compas.uss
+
+
 * the InlineEnum used the `.inline_enum` class
 
 
