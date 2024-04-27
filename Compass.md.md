@@ -10,7 +10,7 @@ The Compass is used to gives and set the heading direction
 
 * **value** : float angle. the heading value in degrees [0-360]
 
-* **angle-range** : float angle, default is 90°. the visible angle range. We see from center andle +/- angle-range
+* **angle-range** : float angle, default is **90°**. the visible angle range = (center +/- angle-range)
 ex : with 200° : ![image](https://github.com/cfloutier/K2UI/assets/11272483/5fe9fd4d-9528-485f-babf-ec8765a31acd)
 it could be useful for larger windows
 
