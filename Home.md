@@ -29,6 +29,18 @@ use The main K2UI.uss as it includes all others uss files
 * [Compass](Compass.md)
 * [ProgressBar](ProgressBar.md)
 * [Tabs](Tabs.md)
+* Graph lines
+
+## Uss 
+
+please use the KerbalUI Theme
+
+And include the `K2UI.uss` file in your xml definition. 
+
+This uss defines global variables and includes all others uss that is used by all controls. 
+Complex controls could have it's own uss file ex : `K2Toggle.uss` or `K2Compas.uss`
+
+to edit those file I adds them to the UIBuilder. But only the main `K2UI.uss` is needed for your own UI file. 
 
 ## KTools
 
