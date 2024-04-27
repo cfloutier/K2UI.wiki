@@ -17,7 +17,7 @@
 
 `.k2-progress-bar` is the main class. 
 
-divided with the #frame, #progress and #label
+divided with the `#frame`, `#progress` and `#label` named elements
 
 the 4 classes are located in the [K2UI.uss](../blob/master/Runtime/USS/K2UI.uss#L221)
 
