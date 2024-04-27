@@ -21,7 +21,19 @@ it could be useful for larger windows
 * the buttons uses the `..k2compas` class. 
 The whole list of subclasses are located into [K2Compas.uss](../blob/main/Runtime/USS/K2Compas.uss)
 
-
+you can change the lines rendering using this set of privates options : 
+```css
+    --center-line-width: 1;
+    --center-line-color: rgb(255, 255, 255);
+    --line-width: 2;
+    --line-color-1: rgb(145, 145, 145);
+    --line-color-2: rgb(104, 104, 104);
+    --line-color-3: rgb(46, 46, 46);
+    --line-y1: 30;
+    --line-y5: 25;
+    --line-y10: 20;
+    --line-y45: 25;
+```
 
 * the InlineEnum used the `.inline_enum` class
 
