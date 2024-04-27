@@ -42,7 +42,7 @@ and with Setting<float> and `ClampSettingInt` for the `K2SliderInt`.
 If you bind a **ClampSetting**,  min and max properties are copied from the settings to the UI.
 
 ex : 
-```
+```cs
    public ClampSetting<int> int_item = new ClampSetting<int>("my_settings.int_item", -5, -10, 10);
 
    public void init(VisualElement panel)
