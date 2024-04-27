@@ -4,9 +4,7 @@ Settings is used for 2 purposes :
 * Bind the internal mod values with UI controls
 
 ------------------
-
 All internal values of the mod could used one setting class to keep data saved and shared with UI.
-
 
 ## Setting<T>
 
@@ -21,7 +19,7 @@ this is a generic class that can be used for main primitives including :
 
 other types could be added later if needed
 
-## constructor
+### constructor
 
 ```
 public Setting(string key, T default_value)
@@ -35,22 +33,22 @@ ex : Define your setting value like that
 public Setting<bool> bool_item = new Setting<bool>("my_settings.bool_item", true);
 ```
 
-## value
+### value
 
-the value is a property
+the value is a property named `V` to be really short to write
 
 ex: 
 ```
-    bool_item.value = true;
+   bool_item.V = true;
 
-   if (bool_item.value) ...
+   if (bool_item.V) ...
 ```
 
-## Reset
+### Reset
 
 the default value can be recovered using the `Reset` function
 
-## Binding 
+### Binding 
 
 use the Bind function that can be found on all K2UI controls to bind values with the UI
 
@@ -62,6 +60,53 @@ ex :
   panel.Q<K2Toggle>("bool_settings").Bind(bool_item);
 ```
 
+* The binding update the UI with the current setting value
+* It is a 2 ways binding : settings value is updated when the user use the UI and the Ui is updated when the setting value is changed
+
+## ClampSetting<T> 
+
+It is used like a standard settings but are limited to `double` and `float`. The value is always clamped between min and max values
+
+### constructor
+
+just min and max are added
+
+```
+public ClampSetting(string path, T default_value, T min, T max)
+```
+
+## ClampSettingInt
+
+use it to clamp int values. It should be integrated with ClampSetting<T> but the comparaison is slightly different from float and double
+
+## ClampSettingInt
+
+## EnumSetting <TEnum>
+
+a setting that can be binded with an **Enum** 
+
+### constructor
+
+ex : 
+```cs
+    public enum MyEnum
+    {
+        Down,
+        Center,
+        Up,
+        Left,
+        Right
+    }
+
+    public class MySettingsClass
+    {
+        public EnumSetting<MyEnum> enum_item = new EnumSetting<MyEnum>("my_settings.enum_item", MyEnum.Center);
+    }
+```
+
+you can acces the value with 
+* the property `V` like other settings
+* but also with the `int_value` property
 
 
 
