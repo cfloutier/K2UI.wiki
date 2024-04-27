@@ -43,7 +43,7 @@ If you bind a **ClampSetting**,  min and max properties are copied from the sett
 
 ex : 
 ```cs
-   public ClampSetting<int> int_item = new ClampSetting<int>("my_settings.int_item", -5, -10, 10);
+   public ClampSettingInt int_item = new ClampSettingInt("my_settings.int_item", -5, -10, 10);
 
    public void init(VisualElement panel)
    {
