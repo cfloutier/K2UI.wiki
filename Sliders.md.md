@@ -43,13 +43,17 @@ If you bind a **ClampSetting**,  min and max properties are copied from the sett
 
 ex : 
 ```cs
+
    public ClampSettingInt int_item = new ClampSettingInt("my_settings.int_item", -5, -10, 10);
+   public ClampSetting<float> float_item = new ClampSetting<float>("my_settings.float_item", 5, 0, 100);
 
    public void init(VisualElement panel)
    {
+        // min max values are taken from the settings
         panel.Q<K2SliderInt>("int_settings").Bind(int_item);
+        panel.Q<K2Slider>("float_settings").Bind(settings.float_item);
    }
-```   
+```
 
 
 
