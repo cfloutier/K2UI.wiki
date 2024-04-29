@@ -1,23 +1,43 @@
-/!\ under progress
-
 This set of controls is used by the K2D2 Kerbal Space Program 2 mod
 
-You can use this repo as an example of use of the controls.
-https://github.com/cfloutier/test_k2ui 
+![image](https://github.com/cfloutier/K2UI/assets/11272483/55fc218f-5cfa-4e2d-8d97-939524d9a711)
 
-----------
+The repo contains all the code needed to build your own mod using the UI Controls found in K2D2
+
+You can find an exemple of use of each the controls in this repo :
+https://github.com/cfloutier/test_k2ui 
+I use it to test the UI behavior before using it in KSP 2
+
+## Installation
+
+
+test K2UI controls
+
+1. : create the mod with the @munix template builder : https://github.com/SpaceWarpDev/SpaceWarp.Template
+
+Follow the Readme.md instructions. It worked like a charm for me
+
+2. : add K2UI as a sub module in the `src/yourMod.Unity/yourMod.Unity/Assets/Runtime` folder
+3. : the K2UI needs Newtonsoft.Json, it is included in Kerbal Main Game But should be added in your Unity Project
+
+edit : `src/test_k2ui.Unity/test_k2ui.Unity/Packages/manifest.json`
+
+and add the line in the modules definition
+```json
+    "com.unity.nuget.newtonsoft-json": "2.0.0"
+```
+
+Then  Open the Unity Project : `src/yourMod.Unity/yourMod.Unity` 
+
+Open the packageManager. Add the git pacvkage : `https://github.com/JamesNK/Newtonsoft.Json.git`
+
 ## UI Builder
+
+All controls are fully editable in the UI Builder. 
 
 Creates a new `Visual Tree Asset` 
 
-all controls are available in the UI Builder :
-
 ![image](https://github.com/cfloutier/K2UI/assets/11272483/fe3969e5-a7e7-49f6-be18-3b60e73935a2)
-
-## .uss
-
-all uss files are located in the `K2UI/Runtime/Controls/USS` folder
-use The main K2UI.uss as it includes all others uss files
 
 ## Controls
 
@@ -29,13 +49,13 @@ use The main K2UI.uss as it includes all others uss files
 * [Compass](Compass.md)
 * [ProgressBar](ProgressBar.md)
 * [Tabs](Tabs.md)
-* Graph lines
+* [Graph lines and Gradients][Graphs.md]
 
 ## Uss 
 
 please use the KerbalUI Theme
 
-And include the `K2UI.uss` file in your xml definition. 
+And include the `K2UI.uss` file in your xml tree definition. 
 
 This uss defines global variables and includes all others uss that is used by all controls. 
 Complex controls could have it's own uss file ex : `K2Toggle.uss` or `K2Compas.uss`
