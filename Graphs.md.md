@@ -22,6 +22,6 @@ use the setPoints function to defines X,Y coordinates of the line.
 
 see the [TestGraph.cs](https://github.com/cfloutier/test_k2ui/blob/main/src/test_k2ui.Unity/test_k2ui.Unity/Assets/Runtime/Test/Graph/TestGraph.cs) class in the test_k2ui project 
 
-
-
+# Gradients. 
  
+you can find example of creating a gradient using color Lerp in this example : [TestAtmGraph.cs](https://github.com/cfloutier/test_k2ui/blob/main/src/test_k2ui.Unity/test_k2ui.Unity/Assets/Runtime/Test/Graph/TestAtmGraph.cs)
