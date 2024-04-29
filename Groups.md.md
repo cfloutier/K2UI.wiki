@@ -7,7 +7,7 @@
 Foldouts are standard foldout but 
 * the uss class has been overloaded to fit the style `.unity-foldout`
 
-* the `ExFoldoutGroup` Control can be added to gather foldouts and ensure that only one is opened at a time
+* the `K2FoldoutGroup` Control can be added to gather foldouts and ensure that only one is opened at a time
 
 adds standard Foldouts as direct childs
 
