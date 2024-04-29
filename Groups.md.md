@@ -13,7 +13,7 @@ adds standard Foldouts as direct childs
 
 ![image](https://github.com/cfloutier/K2UI/assets/11272483/be483429-1f27-4113-b404-e192a0e42a82)
 
-setup the default opened index with the attribute "Opened Index". It will be opened in the UIBuilder and on start up.
+setup the default opened index with the attribute "Opened Index". It will be opened in the UIBuilder and on start up and reload of the UIBuilder.
 
 ![image](https://github.com/cfloutier/K2UI/assets/11272483/612796f0-4c52-431a-9ec5-db748a11059d)
 
