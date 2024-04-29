@@ -49,7 +49,7 @@ Creates a new `Visual Tree Asset`
 * [Compass](Compass.md)
 * [ProgressBar](ProgressBar.md)
 * [Tabs](Tabs.md)
-* [Graph lines and Gradients][Graphs.md]
+* [Graph lines and Gradients](Graphs.md)
 
 ## Uss 
 
