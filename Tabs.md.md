@@ -1,4 +1,16 @@
-Tabs 
+# K2 tabs
+
+In K2D2 The tabs system is used as the central controler. Each Pilot is located under it's tab. Each tab can be Visible or not and On/Off. Each button should have 4 different states. This "compexity" make the K2UI tab system a little bit more complex than simple tabs.
+
+This On/off Feature can be ignored and the tabs can be used an it.
+
+![image](https://github.com/cfloutier/K2UI/assets/11272483/5c1f701d-915a-4097-8f54-93932dc0edc9)
+
+
+
+
+
+
 
 
 ## What is inside the K2Tabs
@@ -14,15 +26,19 @@ I finally had to separate the work into many differents classes :
 * `TabPage` : is a VisualElement used to identiy a page and create it's associated **TabButton**. Thats where we can edit this in the UIBuilder
 * `TabButton` : created by the is TabbedPage in the TabsBar
 * `TabsBar` : have the responsability of showing and hiding pages and changing buttons look on user inputs
+* and the `K2Page` is used a on interface between the UI and the mod. 
+
+
 
 ## K2Page
+
 And finally the Mod pages could overload the `K2Page` base class. This is not a visual element as it should be linked more with the plugin logic. 
 
-This is not mandatory, the Tabs logic can work on itself without this class but is can simplify the work and I advise to use it.
+And it is not mandatory, the Tabs logic can work on itself without this class but is can simplify the work and I advise to use it.
 
-This class can be used to have a different behavior it the page is shown or not to avoid computing things that is not shown to the user.
+This class can be used to have a different behavior it the page if shown or not to avoid computing things that is not useful to the user.
 
-this init of the ui should be done by overiding the `virtual bool onInit()`
+This init of the ui should be done by overiding the `virtual bool onInit()`
 
 and if update is needed on each frame you can overide the  `virtual bool onUpdateUI()`
 
