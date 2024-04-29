@@ -10,7 +10,6 @@ I use it to test the UI behavior before using it in KSP 2
 
 ## Installation
 
-
 test K2UI controls
 
 1. : create the mod with the @munix template builder : https://github.com/SpaceWarpDev/SpaceWarp.Template
@@ -29,7 +28,17 @@ and add the line in the modules definition
 
 Then  Open the Unity Project : `src/yourMod.Unity/yourMod.Unity` 
 
-Open the packageManager. Add the git pacvkage : `https://github.com/JamesNK/Newtonsoft.Json.git`
+Open the packageManager. Add the git package : `https://github.com/JamesNK/Newtonsoft.Json.git`
+
+## using it as a package
+
+This repo can not yet be used as a Unity package or a dependendency Mod in SpaceDock. 
+
+Dor the moment I just add it as a sub module in my projects. But this can change if I find a better way to deal with dependencies. 
+
+You can directly use as git subModule like described upper, or fork it to adjust it to your uses. It can be a good starting point for a bigger set of tools. 
+
+And Pull Request would be fully appreciated. Thanks in advance. 
 
 ## UI Builder
 
