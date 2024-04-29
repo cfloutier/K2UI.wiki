@@ -34,8 +34,8 @@ icon mode can be used by
 * adding the icon as a child VisualElement named `#icon` ![image](https://github.com/cfloutier/K2UI/assets/11272483/59de2e70-f37f-4dcf-90fa-7211e00df564)
 * adds an icon style class `.icon` to the ToggleButton
 * adds either the style, depending on the button size
-  * `big` ![image](https://github.com/cfloutier/K2UI/assets/11272483/f072a8ae-5995-46b3-b3c6-3b01b0116d81)
-  * `mini-toggle` ![image](https://github.com/cfloutier/K2UI/assets/11272483/c8dbd84b-7720-4fa8-87c9-629208f75500)
+  * `.big` ![image](https://github.com/cfloutier/K2UI/assets/11272483/f072a8ae-5995-46b3-b3c6-3b01b0116d81)
+  * `.mini-toggle` ![image](https://github.com/cfloutier/K2UI/assets/11272483/c8dbd84b-7720-4fa8-87c9-629208f75500)
 
 
 
