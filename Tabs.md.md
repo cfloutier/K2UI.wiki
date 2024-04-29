@@ -1,11 +1,17 @@
 # K2 tabs
 
+![image](https://github.com/cfloutier/K2UI/assets/11272483/5c1f701d-915a-4097-8f54-93932dc0edc9)
+
 In K2D2 The tabs system is used as the central controler. Each Pilot is located under it's tab. Each tab can be Visible or not and On/Off. Each button should have 4 different states. This "compexity" make the K2UI tab system a little bit more complex than simple tabs.
 
 This On/off Feature can be ignored and the tabs can be used an it.
 
-![image](https://github.com/cfloutier/K2UI/assets/11272483/5c1f701d-915a-4097-8f54-93932dc0edc9)
 
+## Structure 
+
+Create a `TabbedPage` as a root Element
+
+Adds each page a
 
 
 
